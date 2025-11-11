@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+# Use a TensorFlow version available for modern Python interpreters. 2.18+ is
+# published on PyPI; adjust if you have specific compatibility needs.
+tensorflow>=2.18,<2.21
+pillow
+# Pin numpy to <2 to avoid ABI incompatibilities with some compiled TF
+# extensions. If you know the exact TF build you need, adjust this.
+numpy<2
+python-multipart

@@ -1,0 +1,31 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+env/
+ENV/
+venv.bak/
+# Model files (large binaries) - keep out of git unless you intend to store them
+*.keras
+*.h5
+brain_mri_model
+
+# Virtual environment folders
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+.log
